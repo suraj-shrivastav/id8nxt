@@ -1,0 +1,11 @@
+[project]
+name = "id8nxt-service-health"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["fastapi==0.168.3"]
+
+[tool.vercel]
+entrypoint = "backend.main:app"
+
+[tool.vercel.scripts]
+build = "npm --prefix frontend ci --no-fund --no-audit && npm --prefix frontend run build"
